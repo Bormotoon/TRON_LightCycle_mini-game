@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or idea
+    url: https://github.com/Bormotoon/tron_lightcycle_game/discussions
+    about: Ask about the project or share what you built with it.
+  - name: Security vulnerability
+    url: https://github.com/Bormotoon/tron_lightcycle_game/security/advisories/new
+    about: Report privately — please do not open a public issue.
