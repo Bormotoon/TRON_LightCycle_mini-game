@@ -1,11 +1,13 @@
 import * as React from "react";
 import * as RechartsPrimitive from "recharts";
-import type { LegendPayload } from "recharts/types/component/DefaultLegendContent";
+import type {
+  LegendPayload,
+  VerticalAlignmentType,
+} from "recharts/types/component/DefaultLegendContent";
 import type {
   TooltipPayload,
   TooltipPayloadEntry,
 } from "recharts/types/state/tooltipSlice";
-import type { VerticalAlignmentType } from "recharts/types/component/DefaultLegendContent";
 
 import { cn } from "@/lib/utils";
 
