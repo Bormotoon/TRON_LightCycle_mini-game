@@ -109,9 +109,10 @@ const Carousel = React.forwardRef<
         return;
       }
 
-      onSelect(api);
       api.on("reInit", onSelect);
       api.on("select", onSelect);
+      // Sync initial scroll state after mount without calling setState in effect body
+      api.emit("select");
 
       return () => {
         api?.off("select", onSelect);
